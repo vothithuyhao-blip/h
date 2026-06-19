@@ -1,0 +1,6 @@
+{
+  "name": "Web Quản lí lớp chủ nhiệm 103",
+  "description": "Ứng dụng quản lý lớp học (Class Management System) với kiến trúc tách biệt data provider, hỗ trợ Mock Data cho giáo viên và phụ huynh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
